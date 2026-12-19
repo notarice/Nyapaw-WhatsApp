@@ -78,5 +78,5 @@ Nyapaw WhatsApp is designed to keep your media on your phone.
 
 ## Credits
 
-- **NotArice** — Developer
+- **NotArice**: Yes, it's me
 - **Special Thanks:** Tanuki and Manogamika
