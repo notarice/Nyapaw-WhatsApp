@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Documents opened from a direct (Android 8/9) scan are shared read-only
+         through the FileProvider. Nothing is ever written through this URI. -->
+    <external-path
+        name="external"
+        path="." />
+</paths>

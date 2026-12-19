@@ -1,0 +1,27 @@
+# This host-target section is only used for local host builds (tests and
+# Cargo build scripts) on Windows GNU toolchains. Android targets are linked
+# with the Android NDK toolchain by cargo-ndk.
+[target.x86_64-pc-windows-gnu]
+linker = "rust-lld"
+rustflags = ["-C", "link-self-contained=yes"]
+
+# Android 15+ can run on 16 KB memory pages. Align every native library built
+# from this crate to 16 KB so the shared object is mapped directly without
+# compatibility fallbacks, including the 32-bit ABI shipped by the APK.
+[target.aarch64-linux-android]
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,-z,common-page-size=16384",
+]
+
+[target.armv7-linux-androideabi]
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,-z,common-page-size=16384",
+]
+
+[target.x86_64-linux-android]
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,-z,common-page-size=16384",
+]

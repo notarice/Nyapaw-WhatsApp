@@ -1,0 +1,21 @@
+[package]
+name = "whatsapp_cleaner_core"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Rust core for Nyapaw WhatsApp by NotArice"
+
+[lib]
+name = "whatsapp_cleaner_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = "0.21.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

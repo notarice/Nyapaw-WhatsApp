@@ -1,0 +1,52 @@
+# Gradle and Android local state
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+gradle-app.setting
+
+# IDE and editor files
+.vscode/
+.fleet/
+*.swp
+*~
+
+# Rust
+rust/target/
+*.log
+
+# Build outputs and generated native libraries
+/dist/
+app/src/main/jniLibs/
+*.apk
+*.aab
+*.ap_
+*.hprof
+
+# Python helper output
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local signing material and secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+.env
+.env.*
+keystore.properties
+signing.properties
+google-services.json
+
+# OS noise
+.DS_Store
+Thumbs.db

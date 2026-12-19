@@ -1,0 +1,18 @@
+# Normalize text files in the repository.
+* text=auto
+
+# Gradle wrapper scripts keep native line endings.
+gradlew text eol=lf
+*.bat text eol=crlf
+*.sh text eol=lf
+
+# Binary assets.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.jar binary
+*.so binary
+*.apk binary
+*.aab binary

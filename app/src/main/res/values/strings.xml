@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Nyapaw WhatsApp</string>
+
+    <!-- Kaomoji -->
+    <string name="kaomoji_ready">(・ω・)ノ</string>
+    <string name="kaomoji_scanning_a">(´・_・`)</string>
+    <string name="kaomoji_scanning_b">(´・ω・`)</string>
+    <string name="kaomoji_cleaning_a">(´-ω-`)</string>
+    <string name="kaomoji_cleaning_b">(´-ω-`)ゞ</string>
+    <string name="kaomoji_success">(≧◡≦)</string>
+    <string name="kaomoji_empty_scan">(｡•́︿•̀｡)</string>
+
+    <!-- Home -->
+    <string name="ready_title">Ready to clean?</string>
+    <string name="scanning_title">Scanning media...</string>
+    <string name="scanning_subtitle">Please wait a moment~</string>
+    <string name="cleaning_title">Cleaning media...</string>
+    <string name="cleaned_title">All done!</string>
+    <string name="cleaned_amount_label">Freed up %1$s, yay!!</string>
+
+    <string name="scan_button">Scan</string>
+    <string name="scanning_button">Scanning...</string>
+    <string name="clean_button">Clean</string>
+    <string name="cleaning_button">Cleaning...</string>
+    <string name="about_button">About</string>
+    <string name="back_button">Back</string>
+    <string name="done_button">Done</string>
+
+    <!-- Top controls and menus -->
+    <string name="menu_more">More options</string>
+    <string name="menu_dark_mode">Dark</string>
+    <string name="menu_light_mode">Light</string>
+    <string name="language_code_english" translatable="false">EN</string>
+    <string name="language_code_indonesian" translatable="false">ID</string>
+
+    <!-- Categories -->
+    <string name="category_images">Images</string>
+    <string name="category_videos">Videos</string>
+    <string name="category_audio">Audio</string>
+    <string name="category_documents">Documents</string>
+    <string name="category_stickers">Stickers</string>
+    <string name="category_statuses">Statuses</string>
+    <string name="category_animated_gifs">Animated GIFs</string>
+    <string name="category_voice_notes">Voice Notes</string>
+    <string name="category_video_notes">Video Notes</string>
+    <string name="category_ai_media">AI Media</string>
+    <string name="category_backup_excluded_stickers">Backup Excluded Stickers</string>
+    <string name="category_profile_photos">Profile Photos</string>
+    <string name="category_meta">%1$s • %2$s</string>
+
+    <!-- Category detail and selection -->
+    <string name="selection_hint">Check files to delete. Unchecked files stay safe.</string>
+    <string name="selection_description">Select %1$s for deletion</string>
+    <string name="select_all">Select all</string>
+    <string name="clear_selection">Clear selection</string>
+    <string name="direction_received">Received</string>
+    <string name="direction_sent">Sent</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_size">Size</string>
+    <string name="section_empty">No files in this section</string>
+    <string name="preview_file_description">Preview %1$s</string>
+    <string name="detail_meta">%1$s • %2$s • %3$s</string>
+
+    <!-- Results -->
+    <string name="empty_scan_title">Nothing to sweep!</string>
+    <string name="empty_scan_body">No WhatsApp media found. Your storage is already tidy!</string>
+    <string name="empty_clean_title">All clean!</string>
+    <string name="empty_clean_body">There is no WhatsApp media left to clean.</string>
+    <string name="category_empty">No files in this category</string>
+    <string name="choose_folder">Choose folder</string>
+
+    <!-- Folder and permission access -->
+    <string name="access_modern_title">Choose WhatsApp folder</string>
+    <string name="access_modern_body">Android needs permission to reach WhatsApp media. Choose the WhatsApp or WhatsApp Business folder. Chats, account data, and backups are never touched.</string>
+    <string name="access_legacy_title">Storage permission needed</string>
+    <string name="access_legacy_body">Android 8 and 9 need storage permission so Nyapaw WhatsApp can find and remove WhatsApp media. Chats, account data, and backups are never touched.</string>
+    <string name="access_legacy_denied_body">Storage permission was denied. Allow it, or choose the WhatsApp media folder instead.</string>
+    <string name="access_legacy_blocked_body">Storage permission is blocked. Open system settings to allow it, or choose the WhatsApp media folder instead.</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_choose_folder">Choose folder</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Cleaning confirmation -->
+    <string name="clean_confirm_title">Review before cleaning</string>
+    <string name="clean_confirm_body">Checked files will be permanently deleted. Unchecked files stay safe on your phone.</string>
+    <string name="clean_confirm_protected_label">Kept safe</string>
+    <string name="clean_confirm_delete_label">Will be deleted</string>
+    <string name="clean_confirm_safety">Chats, account data, and backups are never touched.</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Preview -->
+    <string name="preview_loading">Loading preview...</string>
+    <string name="preview_unavailable">Preview isn’t available for this file.</string>
+    <string name="preview_page_of">Page %1$d of %2$d</string>
+    <string name="action_close">Close</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_open">Open</string>
+
+    <!-- Messages -->
+    <string name="scan_failed">Couldn’t scan media. Please try again.</string>
+    <string name="clean_failed">Couldn’t finish cleaning. Please try again.</string>
+    <string name="access_lost">Folder access was lost. Please choose the folder again.</string>
+    <string name="access_invalid_folder">That folder isn’t a WhatsApp media folder. Choose Android/media/com.whatsapp and try again.</string>
+    <string name="access_media_folder_missing">The WhatsApp Media folder wasn’t found there. Make sure WhatsApp has saved media, then choose Android/media/com.whatsapp.</string>
+    <string name="access_permission_failed">Read and write access to the folder wasn’t granted. Choose Android/media/com.whatsapp and allow access.</string>
+    <string name="access_picker_unavailable">The system folder picker isn’t available. Please try again.</string>
+    <string name="access_scan_failed">Couldn’t read WhatsApp media. Please try again or choose the folder again.</string>
+    <string name="open_failed">Couldn’t open this file.</string>
+    <string name="open_no_app">No app can open this file.</string>
+    <string name="generic_error">Something went wrong. Please try again.</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_art_description">NotArice Spica character artwork</string>
+    <string name="about_by" translatable="false">By NotArice</string>
+    <string name="about_by_subtitle" translatable="false">Nah, I just do prompting XD</string>
+    <string name="about_crafted" translatable="false">Crafted with Serica</string>
+    <string name="about_crafted_subtitle" translatable="false">My brainstorming partner &lt;3</string>
+    <string name="about_tanuki" translatable="false">Special Thanks to Tanuki and Manogamika</string>
+    <string name="about_tanuki_subtitle" translatable="false">Thanks for bringing the AI agent to life~</string>
+    <string name="about_tanuki_help" translatable="false">Thanks for helping make this app better &gt;w&lt;</string>
+    <string name="about_built" translatable="false">Built with DeepSeek</string>
+    <string name="about_built_subtitle" translatable="false">It did the coding magic, mwaha</string>
+    <string name="about_version" translatable="false">Version %1$s</string>
+    <string name="about_copyright" translatable="false">© 2026 NotArice</string>
+
+    <!-- Plurals -->
+    <plurals name="file_count">
+        <item quantity="one">%1$d file</item>
+        <item quantity="other">%1$d files</item>
+    </plurals>
+    <plurals name="files_removed">
+        <item quantity="one">%1$d file removed</item>
+        <item quantity="other">%1$d files removed</item>
+    </plurals>
+    <plurals name="files_kept">
+        <item quantity="one">%1$d file kept safe</item>
+        <item quantity="other">%1$d files kept safe</item>
+    </plurals>
+    <plurals name="files_failed">
+        <item quantity="one">%1$d file couldn’t be deleted</item>
+        <item quantity="other">%1$d files couldn’t be deleted</item>
+    </plurals>
+    <plurals name="processing_files">
+        <item quantity="one">%1$d of %2$d file</item>
+        <item quantity="other">%1$d of %2$d files</item>
+    </plurals>
+</resources>
