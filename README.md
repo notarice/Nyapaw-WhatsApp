@@ -1,5 +1,6 @@
 # Nyapaw WhatsApp
 
+⚠️ AI slop detected. Use at your own risk. XD
 **Cleaning up WhatsApp shouldn't be complicated!**
 
 Tired of digging through WhatsApp folders just to find and delete unwanted media?
