@@ -34,7 +34,18 @@ Simple, right? That's exactly how it should be.
 
 ## Installation
 
-This repository contains the source code. To install the app, build a debug APK:
+### Just want the app?
+
+Grab the latest APK from the [latest GitHub Release](https://github.com/notarice/Nyapaw-WhatsApp/releases/latest).
+
+1. Download the release APK on your Android device.
+2. Open the downloaded file.
+3. If Android asks, allow installation from your browser or file manager (unknown sources).
+4. Install the app, then open Nyapaw WhatsApp and tap **Scan**.
+
+### Build it yourself
+
+If you're a developer or prefer to build from source:
 
 1. Install the build tools:
    - JDK 17
