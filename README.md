@@ -41,7 +41,7 @@ Grab the latest APK from the [latest GitHub Release](https://github.com/notarice
 1. Download the release APK on your Android device.
 2. Open the downloaded file.
 3. If Android asks, allow installation from your browser or file manager (unknown sources).
-4. Install the app, then open Nyapaw WhatsApp and tap **Scan**.
+4. Install the app, then open Nyapaw WhatsApp and tap **Broom Icon**.
 
 ### Build it yourself
 
